@@ -1,0 +1,253 @@
+2025-12-11T22:57:24.642+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Starting TranspoApplication using Java 17.0.16 with PID 10660 (G:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks\Back-End-Transpo-main\Back-End-Transpo-main\target\classes started by DELL in g:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks)
+2025-12-11T22:57:24.644+05:30 DEBUG 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-11T22:57:24.649+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-11T22:57:25.216+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11T22:57:25.387+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 166 ms. Found 5 JPA repository interfaces.
+2025-12-11T22:57:25.702+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2025-12-11T22:57:25.702+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-11T22:57:25.702+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11T22:57:25.812+05:30  INFO 10660 --- [transpo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-11T22:57:25.814+05:30  INFO 10660 --- [transpo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1155 ms
+2025-12-11T22:57:26.037+05:30  INFO 10660 --- [transpo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11T22:57:26.068+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-11T22:57:26.203+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11T22:57:26.220+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-12-11T22:57:26.478+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@4c8a406e
+2025-12-11T22:57:26.500+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-12-11T22:57:26.529+05:30  WARN 10660 --- [transpo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-11T22:57:26.553+05:30  INFO 10660 --- [transpo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11T22:57:26.818+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11T22:57:26.984+05:30  INFO 10660 --- [transpo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:57:27.353+05:30  WARN 10660 --- [transpo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11T22:57:27.398+05:30  INFO 10660 --- [transpo] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-11T22:57:27.411+05:30  WARN 10660 --- [transpo] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11T22:57:27.782+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-11T22:57:27.833+05:30  WARN 10660 --- [transpo] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-11T22:57:27.990+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-11T22:57:28.046+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2025-12-11T22:57:28.066+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Started TranspoApplication in 3.551 seconds (process running for 2808.921)
+2025-12-11T22:57:28.216+05:30  INFO 10660 --- [transpo] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-12-11T22:57:55.671+05:30  INFO 10660 --- [transpo] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-11T22:57:55.681+05:30  INFO 10660 --- [transpo] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11T22:57:55.944+05:30  INFO 10660 --- [transpo] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-11T22:57:55.950+05:30  INFO 10660 --- [transpo] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:57:55.953+05:30  INFO 10660 --- [transpo] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-12-11T22:57:55.978+05:30  INFO 10660 --- [transpo] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-12-11T22:57:56.164+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Starting TranspoApplication using Java 17.0.16 with PID 10660 (G:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks\Back-End-Transpo-main\Back-End-Transpo-main\target\classes started by DELL in g:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks)
+2025-12-11T22:57:56.166+05:30 DEBUG 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-11T22:57:56.184+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-11T22:57:57.037+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11T22:57:57.107+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 5 JPA repository interfaces.
+2025-12-11T22:57:57.351+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2025-12-11T22:57:57.353+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-11T22:57:57.355+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11T22:57:57.436+05:30  INFO 10660 --- [transpo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-11T22:57:57.439+05:30  INFO 10660 --- [transpo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1240 ms
+2025-12-11T22:57:57.563+05:30  INFO 10660 --- [transpo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11T22:57:57.571+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-11T22:57:57.603+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11T22:57:57.608+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-12-11T22:57:57.740+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@5bfea324
+2025-12-11T22:57:57.740+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-12-11T22:57:57.758+05:30  WARN 10660 --- [transpo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-11T22:57:57.764+05:30  INFO 10660 --- [transpo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11T22:57:58.530+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11T22:57:58.686+05:30  INFO 10660 --- [transpo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:57:59.148+05:30  WARN 10660 --- [transpo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11T22:57:59.174+05:30  INFO 10660 --- [transpo] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-11T22:57:59.182+05:30  WARN 10660 --- [transpo] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11T22:57:59.424+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-11T22:57:59.477+05:30  WARN 10660 --- [transpo] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-11T22:57:59.571+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-11T22:57:59.629+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2025-12-11T22:57:59.642+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Started TranspoApplication in 3.554 seconds (process running for 2840.498)
+2025-12-11T22:57:59.746+05:30  INFO 10660 --- [transpo] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-12-11T22:58:02.218+05:30  INFO 10660 --- [transpo] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-11T22:58:02.471+05:30  INFO 10660 --- [transpo] [Thread-11] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11T22:58:03.701+05:30  INFO 10660 --- [transpo] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-11T22:58:03.705+05:30  INFO 10660 --- [transpo] [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:03.710+05:30  INFO 10660 --- [transpo] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-12-11T22:58:03.728+05:30  INFO 10660 --- [transpo] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2025-12-11T22:58:03.882+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Starting TranspoApplication using Java 17.0.16 with PID 10660 (G:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks\Back-End-Transpo-main\Back-End-Transpo-main\target\classes started by DELL in g:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks)
+2025-12-11T22:58:03.937+05:30 DEBUG 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-11T22:58:03.941+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-11T22:58:04.385+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11T22:58:04.451+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 5 JPA repository interfaces.
+2025-12-11T22:58:04.690+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2025-12-11T22:58:04.698+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-11T22:58:04.704+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11T22:58:04.833+05:30  INFO 10660 --- [transpo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-11T22:58:04.855+05:30  INFO 10660 --- [transpo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 866 ms
+2025-12-11T22:58:04.944+05:30  INFO 10660 --- [transpo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11T22:58:04.954+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-11T22:58:05.002+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11T22:58:05.019+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2025-12-11T22:58:05.182+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@41c80b0b
+2025-12-11T22:58:05.188+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2025-12-11T22:58:05.220+05:30  WARN 10660 --- [transpo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-11T22:58:05.227+05:30  INFO 10660 --- [transpo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11T22:58:05.436+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11T22:58:05.598+05:30  INFO 10660 --- [transpo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:05.905+05:30  WARN 10660 --- [transpo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11T22:58:05.915+05:30  INFO 10660 --- [transpo] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-11T22:58:05.928+05:30  WARN 10660 --- [transpo] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11T22:58:06.128+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-11T22:58:06.167+05:30  WARN 10660 --- [transpo] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-11T22:58:06.287+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-11T22:58:06.332+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2025-12-11T22:58:06.349+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Started TranspoApplication in 2.531 seconds (process running for 2847.205)
+2025-12-11T22:58:06.471+05:30  INFO 10660 --- [transpo] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-12-11T22:58:11.016+05:30  INFO 10660 --- [transpo] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-11T22:58:11.024+05:30  INFO 10660 --- [transpo] [Thread-15] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11T22:58:11.444+05:30  INFO 10660 --- [transpo] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-11T22:58:11.454+05:30  INFO 10660 --- [transpo] [Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:11.466+05:30  INFO 10660 --- [transpo] [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2025-12-11T22:58:11.497+05:30  INFO 10660 --- [transpo] [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2025-12-11T22:58:11.692+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Starting TranspoApplication using Java 17.0.16 with PID 10660 (G:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks\Back-End-Transpo-main\Back-End-Transpo-main\target\classes started by DELL in g:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks)
+2025-12-11T22:58:11.715+05:30 DEBUG 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-11T22:58:11.722+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-11T22:58:12.230+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11T22:58:12.292+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 5 JPA repository interfaces.
+2025-12-11T22:58:12.526+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2025-12-11T22:58:12.531+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-11T22:58:12.540+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11T22:58:12.609+05:30  INFO 10660 --- [transpo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-11T22:58:12.613+05:30  INFO 10660 --- [transpo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 879 ms
+2025-12-11T22:58:12.712+05:30  INFO 10660 --- [transpo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11T22:58:12.725+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-11T22:58:12.764+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11T22:58:12.782+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2025-12-11T22:58:12.963+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection org.postgresql.jdbc.PgConnection@421fa791
+2025-12-11T22:58:12.965+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2025-12-11T22:58:12.982+05:30  WARN 10660 --- [transpo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-11T22:58:12.995+05:30  INFO 10660 --- [transpo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11T22:58:13.177+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11T22:58:13.309+05:30  INFO 10660 --- [transpo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:13.585+05:30  WARN 10660 --- [transpo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11T22:58:13.599+05:30  INFO 10660 --- [transpo] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-11T22:58:13.648+05:30  WARN 10660 --- [transpo] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11T22:58:13.841+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-11T22:58:13.863+05:30  WARN 10660 --- [transpo] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-11T22:58:13.972+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-11T22:58:14.000+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2025-12-11T22:58:14.010+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Started TranspoApplication in 2.381 seconds (process running for 2854.866)
+2025-12-11T22:58:14.293+05:30  INFO 10660 --- [transpo] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-12-11T22:58:18.765+05:30  INFO 10660 --- [transpo] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-11T22:58:18.777+05:30  INFO 10660 --- [transpo] [Thread-19] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11T22:58:19.530+05:30  INFO 10660 --- [transpo] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-11T22:58:19.532+05:30  INFO 10660 --- [transpo] [Thread-19] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:19.534+05:30  INFO 10660 --- [transpo] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2025-12-11T22:58:19.550+05:30  INFO 10660 --- [transpo] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2025-12-11T22:58:19.713+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Starting TranspoApplication using Java 17.0.16 with PID 10660 (G:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks\Back-End-Transpo-main\Back-End-Transpo-main\target\classes started by DELL in g:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks)
+2025-12-11T22:58:19.713+05:30 DEBUG 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-11T22:58:19.715+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-11T22:58:20.186+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11T22:58:20.274+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 5 JPA repository interfaces.
+2025-12-11T22:58:20.492+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2025-12-11T22:58:20.510+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-11T22:58:20.512+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11T22:58:20.605+05:30  INFO 10660 --- [transpo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-11T22:58:20.618+05:30  INFO 10660 --- [transpo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 893 ms
+2025-12-11T22:58:20.694+05:30  INFO 10660 --- [transpo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11T22:58:20.700+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-11T22:58:20.753+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11T22:58:20.761+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2025-12-11T22:58:20.971+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection org.postgresql.jdbc.PgConnection@3c292799
+2025-12-11T22:58:20.977+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2025-12-11T22:58:21.007+05:30  WARN 10660 --- [transpo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-11T22:58:21.016+05:30  INFO 10660 --- [transpo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11T22:58:21.425+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11T22:58:21.780+05:30  INFO 10660 --- [transpo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:22.046+05:30  WARN 10660 --- [transpo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11T22:58:22.158+05:30  INFO 10660 --- [transpo] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-11T22:58:22.177+05:30  WARN 10660 --- [transpo] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11T22:58:23.254+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-11T22:58:23.280+05:30  WARN 10660 --- [transpo] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-11T22:58:23.458+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-11T22:58:23.601+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2025-12-11T22:58:23.617+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Started TranspoApplication in 3.949 seconds (process running for 2864.474)
+2025-12-11T22:58:23.790+05:30  INFO 10660 --- [transpo] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-12-11T22:58:51.033+05:30  INFO 10660 --- [transpo] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-11T22:58:51.037+05:30  INFO 10660 --- [transpo] [Thread-23] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11T22:58:51.478+05:30  INFO 10660 --- [transpo] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-11T22:58:51.484+05:30  INFO 10660 --- [transpo] [Thread-23] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:51.488+05:30  INFO 10660 --- [transpo] [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2025-12-11T22:58:51.531+05:30  INFO 10660 --- [transpo] [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2025-12-11T22:58:51.728+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Starting TranspoApplication using Java 17.0.16 with PID 10660 (G:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks\Back-End-Transpo-main\Back-End-Transpo-main\target\classes started by DELL in g:\3rd year 2nd Sem\COSC 32133-Full Stack\FullStack_project_backend\myworks)
+2025-12-11T22:58:51.731+05:30 DEBUG 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-11T22:58:51.732+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-11T22:58:52.209+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11T22:58:52.308+05:30  INFO 10660 --- [transpo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 94 ms. Found 5 JPA repository interfaces.
+2025-12-11T22:58:52.702+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2025-12-11T22:58:52.704+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-11T22:58:52.710+05:30  INFO 10660 --- [transpo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11T22:58:52.781+05:30  INFO 10660 --- [transpo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-11T22:58:52.790+05:30  INFO 10660 --- [transpo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1054 ms
+2025-12-11T22:58:52.866+05:30  INFO 10660 --- [transpo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11T22:58:52.893+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-11T22:58:52.927+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11T22:58:52.940+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2025-12-11T22:58:53.082+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection org.postgresql.jdbc.PgConnection@7d659df5
+2025-12-11T22:58:53.084+05:30  INFO 10660 --- [transpo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2025-12-11T22:58:53.106+05:30  WARN 10660 --- [transpo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-11T22:58:53.118+05:30  INFO 10660 --- [transpo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-7)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11T22:58:53.425+05:30  INFO 10660 --- [transpo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11T22:58:53.732+05:30  INFO 10660 --- [transpo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11T22:58:54.026+05:30  WARN 10660 --- [transpo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11T22:58:54.101+05:30  INFO 10660 --- [transpo] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-11T22:58:54.107+05:30  WARN 10660 --- [transpo] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11T22:58:54.274+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-11T22:58:54.310+05:30  WARN 10660 --- [transpo] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-11T22:58:54.392+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-12-11T22:58:54.406+05:30  INFO 10660 --- [transpo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2025-12-11T22:58:54.415+05:30  INFO 10660 --- [transpo] [restartedMain] com.Transpo.transpo.TranspoApplication   : Started TranspoApplication in 2.75 seconds (process running for 2895.271)
+2025-12-11T22:58:54.473+05:30  INFO 10660 --- [transpo] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-12-11T22:59:59.379+05:30  INFO 10660 --- [transpo] [http-nio-9091-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-11T22:59:59.381+05:30  INFO 10660 --- [transpo] [http-nio-9091-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-11T22:59:59.390+05:30  INFO 10660 --- [transpo] [http-nio-9091-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-12-11T22:59:59.429+05:30  WARN 10660 --- [transpo] [http-nio-9091-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource auth.]
+2025-12-11T23:00:04.797+05:30  WARN 10660 --- [transpo] [http-nio-9091-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource auth.]
+2025-12-11T23:00:35.314+05:30  WARN 10660 --- [transpo] [http-nio-9091-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource auth.]
+2025-12-11T23:01:05.579+05:30  WARN 10660 --- [transpo] [http-nio-9091-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource auth.]
