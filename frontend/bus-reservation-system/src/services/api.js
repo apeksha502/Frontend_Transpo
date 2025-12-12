@@ -8,9 +8,10 @@ const api = axios.create({
   headers: {
     'Content-Type': 'application/json',
   },
+  withCredentials: true, // Important for session cookies
 });
 
-// Request interceptor to add auth token
+// Request interceptor
 api.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem('token');
@@ -24,16 +25,20 @@ api.interceptors.request.use(
   }
 );
 
-// Response interceptor for error handling
+// Response interceptor
 api.interceptors.response.use(
   (response) => response,
   (error) => {
     if (error.response?.status === 401) {
-      // Handle unauthorized access
+      localStorage.removeItem('isAuthenticated');
+      localStorage.removeItem('userRole');
+      localStorage.removeItem('username');
       localStorage.removeItem('token');
       window.location.href = '/login';
+      toast.error('Session expired. Please login again.');
     } else if (error.response?.status === 403) {
       toast.error('You do not have permission to perform this action');
+      window.location.href = '/unauthorized';
     } else if (error.response?.data?.message) {
       toast.error(error.response.data.message);
     } else {
@@ -42,6 +47,14 @@ api.interceptors.response.use(
     return Promise.reject(error);
   }
 );
+
+// Auth API calls (Connect to your Spring Boot backend)
+export const authApi = {
+  login: (credentials) => api.post('/auth/login', credentials),
+  register: (userData) => api.post('/auth/register', userData),
+  whoami: () => api.get('/auth/whoami'),
+  logout: () => api.post('/auth/logout'),
+};
 
 // Bus API calls
 export const busApi = {
@@ -77,13 +90,6 @@ export const reservationApi = {
   getByEmail: (email) => api.get(`/api/reservations/by-email?email=${email}`),
   book: (reservationData) => api.post('/api/reservations/book', reservationData),
   cancel: (id) => api.delete(`/api/reservations/${id}`),
-};
-
-// Auth API calls
-export const authApi = {
-  login: (credentials) => api.post('/auth/login', credentials),
-  register: (userData) => api.post('/auth/register', userData),
-  whoami: () => api.get('/auth/whoami'),
 };
 
 export default api;
