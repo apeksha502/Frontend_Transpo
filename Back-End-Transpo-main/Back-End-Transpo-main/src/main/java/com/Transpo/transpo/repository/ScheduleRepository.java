@@ -1,19 +1,17 @@
 package com.Transpo.transpo.repository;
 
 import com.Transpo.transpo.model.Schedule;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Lock;
-import org.springframework.data.jpa.repository.Query;
-import org.springframework.data.repository.query.Param;
-import jakarta.persistence.LockModeType;
+import org.springframework.data.mongodb.repository.MongoRepository;
 
 import java.util.List;
 
-public interface ScheduleRepository extends JpaRepository<Schedule, Long> {
+public interface ScheduleRepository extends MongoRepository<Schedule, String> {
 
-    List<Schedule> findByRouteOriginAndRouteDestination(String origin, String destination);
+    // Schedule stores routeId (String). Replace invalid property-based query
+    // (which referenced non-existent Schedule.routeOrigin) with a query
+    // that searches by the stored routeId. Higher-level code should resolve
+    // Route(s) by origin/destination and pass the routeId(s) here.
+    List<Schedule> findByRouteId(String routeId);
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    @Query("select s from Schedule s where s.id = :id")
-    Schedule findScheduleById(@Param("id") Long id);
+    Schedule findScheduleById(String id);
 }

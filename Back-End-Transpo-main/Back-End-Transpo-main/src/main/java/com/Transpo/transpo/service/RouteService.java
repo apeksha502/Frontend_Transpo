@@ -24,11 +24,11 @@ public class RouteService {
         return repo.findAll();
     }
 
-    public Optional<Route> findById(Long id) {
+    public Optional<Route> findById(String id) {
         return repo.findById(id);
     }
 
-    public Route update(Long id, Route updated) {
+    public Route update(String id, Route updated) {
         return repo.findById(id).map(r -> {
             r.setOrigin(updated.getOrigin());
             r.setDestination(updated.getDestination());
@@ -36,7 +36,7 @@ public class RouteService {
         }).orElseThrow(() -> new RuntimeException("Route not found"));
     }
 
-    public void delete(Long id) {
+    public void delete(String id) {
         repo.deleteById(id);
     }
 }

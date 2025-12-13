@@ -32,15 +32,22 @@ public class ScheduleController {
         return ResponseEntity.ok(dtos);
     }
 
+    @GetMapping("/search")
+    public ResponseEntity<List<ScheduleDTO>> search(@RequestParam String origin, @RequestParam String destination) {
+        List<ScheduleDTO> dtos = service.findByOriginAndDestination(origin, destination)
+                .stream().map(ScheduleMapper::toDto).collect(Collectors.toList());
+        return ResponseEntity.ok(dtos);
+    }
+
     @GetMapping("/{id}")
-    public ResponseEntity<ScheduleDTO> get(@PathVariable Long id) {
+        public ResponseEntity<ScheduleDTO> get(@PathVariable String id) {
         Schedule s = service.get(id);
         if (s == null) return ResponseEntity.notFound().build();
         return ResponseEntity.ok(ScheduleMapper.toDto(s));
     }
 
     @GetMapping("/{id}/seats")
-    public ResponseEntity<?> seats(@PathVariable Long id) {
+        public ResponseEntity<?> seats(@PathVariable String id) {
         var info = service.getSeatInfo(id);
         return ResponseEntity.ok(info);
     }

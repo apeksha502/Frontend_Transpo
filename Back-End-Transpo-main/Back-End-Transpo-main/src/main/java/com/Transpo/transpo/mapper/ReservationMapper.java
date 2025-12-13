@@ -9,7 +9,7 @@ public class ReservationMapper {
         if (r == null) return null;
         ReservationDTO d = new ReservationDTO();
         d.setId(r.getId());
-        d.setScheduleId(r.getSchedule() != null ? r.getSchedule().getId() : null);
+        d.setScheduleId(r.getScheduleId());
         d.setPassengerName(r.getPassengerName());
         d.setPassengerEmail(r.getPassengerEmail());
         d.setSeatNumber(r.getSeatNumber());

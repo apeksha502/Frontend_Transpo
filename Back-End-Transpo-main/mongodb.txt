@@ -1,0 +1,5 @@
+mongodb
+
+rPIToa4qzlloA7ry
+
+mongodb+srv://apekshaponnamperuma_db_user:rPIToa4qzlloA7ry@cluster0.wd1ty5z.mongodb.net/

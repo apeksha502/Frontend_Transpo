@@ -30,14 +30,14 @@ public class BusController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<BusDTO> get(@PathVariable Long id) {
+    public ResponseEntity<BusDTO> get(@PathVariable String id) {
         Bus b = busService.getBusById(id);
         if (b == null) return ResponseEntity.notFound().build();
         return ResponseEntity.ok(BusMapper.toDto(b));
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<?> delete(@PathVariable Long id) {
+    public ResponseEntity<?> delete(@PathVariable String id) {
         busService.deleteBus(id);
         return ResponseEntity.ok().build();
     }

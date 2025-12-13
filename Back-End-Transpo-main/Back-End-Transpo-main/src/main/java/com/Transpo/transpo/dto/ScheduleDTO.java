@@ -3,10 +3,10 @@ package com.Transpo.transpo.dto;
 import java.time.LocalDateTime;
 
 public class ScheduleDTO {
-    private Long id;
-    private Long busId;
+    private String id;
+    private String busId;
     private String busNumber;
-    private Long routeId;
+    private String routeId;
     private String origin;
     private String destination;
     private LocalDateTime departureTime;
@@ -17,17 +17,17 @@ public class ScheduleDTO {
 
     // getters / setters
 
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
 
-    public Long getBusId() { return busId; }
-    public void setBusId(Long busId) { this.busId = busId; }
+    public String getBusId() { return busId; }
+    public void setBusId(String busId) { this.busId = busId; }
 
     public String getBusNumber() { return busNumber; }
     public void setBusNumber(String busNumber) { this.busNumber = busNumber; }
 
-    public Long getRouteId() { return routeId; }
-    public void setRouteId(Long routeId) { this.routeId = routeId; }
+    public String getRouteId() { return routeId; }
+    public void setRouteId(String routeId) { this.routeId = routeId; }
 
     public String getOrigin() { return origin; }
     public void setOrigin(String origin) { this.origin = origin; }

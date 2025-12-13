@@ -16,7 +16,7 @@ public class RouteMapper {
     public static Route toEntity(RouteDTO d) {
         if (d == null) return null;
         Route r = new Route();
-        r.setId(d.getId());
+        // MongoDB auto-generates IDs, no need to set
         r.setOrigin(d.getOrigin());
         r.setDestination(d.getDestination());
         return r;

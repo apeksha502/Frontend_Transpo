@@ -1,20 +1,21 @@
 package com.Transpo.transpo.model;
 
-import jakarta.persistence.*;
+import org.springframework.data.annotation.Id;
 import java.time.LocalDateTime;
 
-@Entity
-@Table(name = "schedules")
+import org.springframework.data.mongodb.core.mapping.Document;
+
+@Document(collection = "schedules")
 public class Schedule {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    
+    private String id;
 
-    @ManyToOne(optional = false)
-    private Bus bus;
-    @ManyToOne(optional = false)
-    private Route route;
+   
+    private String busId;
+   
+    private String routeId;
 
     private LocalDateTime departurTime;
 
@@ -26,9 +27,9 @@ public class Schedule {
     public Schedule() {
     }
 
-    public Schedule(Bus bus, Route route, LocalDateTime departurTime, double fare, int availableSeats) {
-        this.bus = bus;
-        this.route = route;
+    public Schedule(String busId, String routeId, LocalDateTime departurTime, double fare, int availableSeats) {
+        this.busId = busId;
+        this.routeId = routeId;
         this.departurTime = departurTime;
         this.fare = fare;
         this.availableSeats = availableSeats;
@@ -36,19 +37,19 @@ public class Schedule {
 
     //getters and setters
 
-    public Long getId() {
+    public String getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(String id) {
         this.id = id;
     }
 
-    public Bus getBus(){return bus; }
-    public void setBus(Bus bus){ this.bus = bus; }
+    public String getBusId(){return busId; }
+    public void setBusId(String busId){ this.busId = busId; }
 
-    public Route getRoute(){ return route; }
-    public void setRoute(Route route){ this.route = route; }
+    public String getRouteId(){ return routeId; }
+    public void setRouteId(String routeId){ this.routeId = routeId; }
 
     public LocalDateTime getDeparturTime() {
         return departurTime;

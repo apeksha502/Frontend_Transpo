@@ -3,8 +3,8 @@ package com.Transpo.transpo.dto;
 import java.time.LocalDateTime;
 
 public class ReservationDTO {
-    private Long id;
-    private Long scheduleId;
+    private String id;
+    private String scheduleId;
     private String passengerName;
     private String passengerEmail;
     private int seatNumber;
@@ -14,11 +14,11 @@ public class ReservationDTO {
 
     // getters/setters
 
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
 
-    public Long getScheduleId() { return scheduleId; }
-    public void setScheduleId(Long scheduleId) { this.scheduleId = scheduleId; }
+    public String getScheduleId() { return scheduleId; }
+    public void setScheduleId(String scheduleId) { this.scheduleId = scheduleId; }
 
     public String getPassengerName() { return passengerName; }
     public void setPassengerName(String passengerName) { this.passengerName = passengerName; }

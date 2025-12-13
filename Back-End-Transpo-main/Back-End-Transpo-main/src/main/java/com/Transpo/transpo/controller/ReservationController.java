@@ -22,7 +22,18 @@ public class ReservationController {
 
     @PostMapping("/book")
     public ResponseEntity<ReservationDTO> book(@RequestBody Map<String, Object> req) {
-        Long scheduleId = Long.valueOf(String.valueOf(req.get("scheduleId")));
+        String scheduleId = String.valueOf(req.get("scheduleId"));
+        String name = String.valueOf(req.get("passengerName"));
+        String email = String.valueOf(req.get("passengerEmail"));
+        int seatNumber = Integer.parseInt(String.valueOf(req.get("seatNumber")));
+        Reservation r = reservationService.bookSeat(scheduleId, name, email, seatNumber);
+        return ResponseEntity.ok(ReservationMapper.toDto(r));
+    }
+
+    // Alternative POST endpoint without extra path - accepts same body as /book
+    @PostMapping
+    public ResponseEntity<ReservationDTO> create(@RequestBody Map<String, Object> req) {
+        String scheduleId = String.valueOf(req.get("scheduleId"));
         String name = String.valueOf(req.get("passengerName"));
         String email = String.valueOf(req.get("passengerEmail"));
         int seatNumber = Integer.parseInt(String.valueOf(req.get("seatNumber")));
@@ -37,8 +48,21 @@ public class ReservationController {
         return ResponseEntity.ok(list);
     }
 
+    @GetMapping
+    public ResponseEntity<List<ReservationDTO>> list(){
+        List<ReservationDTO> list = reservationService.getAllReservations()
+                .stream().map(ReservationMapper::toDto).collect(Collectors.toList());
+        return ResponseEntity.ok(list);
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<ReservationDTO> getById(@PathVariable String id){
+        Reservation r = reservationService.getReservationById(id);
+        return ResponseEntity.ok(ReservationMapper.toDto(r));
+    }
+
     @DeleteMapping("/{id}")
-    public ResponseEntity<Map<String,String>> cancel(@PathVariable Long id){
+    public ResponseEntity<Map<String,String>> cancel(@PathVariable String id){
         reservationService.cancelReservation(id);
         return ResponseEntity.ok(Map.of("message","cancelled"));
     }

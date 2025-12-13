@@ -1,19 +1,18 @@
 package com.Transpo.transpo.model;
 
-import jakarta.persistence.*;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
 
-@Entity
-@Table(name = "routes")
+@Document(collection = "routes")
 public class Route {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private String id;
 
-    @Column(nullable=false)
+   
     private String origin;
 
-    @Column(nullable=false)
+    
     private String destination;
 
     public Route() {}
@@ -23,8 +22,8 @@ public class Route {
         this.destination = destination;
     }
 
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
 
     public String getOrigin() { return origin; }
     public void setOrigin(String origin) { this.origin = origin; }

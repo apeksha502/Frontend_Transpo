@@ -1,19 +1,17 @@
 package com.Transpo.transpo.model;
 
-import jakarta.persistence.*;
+
 import java.time.LocalDateTime;
 
-@Entity
-@Table(name = "reservations")
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
+
+@Document(collection = "reservations")
 public class Reservation {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
-    @ManyToOne(optional = false)
-    private Schedule schedule;
-
+    private String id;
+    private String scheduleId;
     private String passengerName;
     private String passengerEmail;
     private int seatNumber;
@@ -23,22 +21,24 @@ public class Reservation {
     public Reservation() {
     }
 
-    public Reservation(Schedule schedule, String passengerName, String passengerEmail, int seatNumber) {
-        this.schedule = schedule;
+    public Reservation(String id, String scheduleId, String passengerName, String passengerEmail, int seatNumber, LocalDateTime bookingTime) {
+        this.id = id;
+        this.scheduleId = scheduleId;
         this.passengerName = passengerName;
         this.passengerEmail = passengerEmail;
         this.seatNumber = seatNumber;
+        this.bookingTime = bookingTime;
     }
 
     //getters and setters
 
-    public Long getId() {
+    public String getId() {
         return id;
     }
-    public void setId(Long id){this.id = id;}
+    public void setId(String id){this.id = id;}
 
-    public Schedule getSchedule(){return schedule;}
-    public void setSchedule(Schedule schedule){ this.schedule = schedule; }
+    public String getScheduleId(){return scheduleId;}
+    public void setScheduleId(String scheduleId){ this.scheduleId = scheduleId; }
 
     public String getPassengerName() {
         return passengerName;

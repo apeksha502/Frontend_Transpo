@@ -30,18 +30,18 @@ public class RouteController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<RouteDTO> get(@PathVariable Long id) {
+    public ResponseEntity<RouteDTO> get(@PathVariable String id) {
         return service.findById(id).map(r -> ResponseEntity.ok(RouteMapper.toDto(r))).orElse(ResponseEntity.notFound().build());
     }
 
     @PutMapping("/{id}")
-    public ResponseEntity<RouteDTO> update(@PathVariable Long id, @RequestBody RouteDTO dto) {
+    public ResponseEntity<RouteDTO> update(@PathVariable String id, @RequestBody RouteDTO dto) {
         Route updated = service.update(id, RouteMapper.toEntity(dto));
         return ResponseEntity.ok(RouteMapper.toDto(updated));
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<?> delete(@PathVariable Long id) {
+    public ResponseEntity<?> delete(@PathVariable String id) {
         service.delete(id);
         return ResponseEntity.ok().build();
     }

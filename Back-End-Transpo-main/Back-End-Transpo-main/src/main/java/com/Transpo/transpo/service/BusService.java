@@ -24,12 +24,12 @@ public class BusService {
         return busRepository.findAll();
     }
 
-    public Bus getBusById(Long id) {
+    public Bus getBusById(String id) {
         return busRepository.findById(id)
                 .orElseThrow(() -> new NotFoundException("Bus not found with id: " + id));
     }
 
-    public Bus updateBus(Long id, Bus updatedBus) {
+    public Bus updateBus(String id, Bus updatedBus) {
         Bus bus = getBusById(id);
 
         bus.setBusNumber(updatedBus.getBusNumber());
@@ -39,7 +39,7 @@ public class BusService {
         return busRepository.save(bus);
     }
 
-    public void deleteBus(Long id) {
+    public void deleteBus(String id) {
         if (!busRepository.existsById(id)) {
             throw new NotFoundException("Bus not found with id: " + id);
         }

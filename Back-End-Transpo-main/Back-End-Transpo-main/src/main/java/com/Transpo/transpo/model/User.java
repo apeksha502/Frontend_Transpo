@@ -1,28 +1,19 @@
 package com.Transpo.transpo.model;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import org.springframework.data.mongodb.core.mapping.Document;
 
-@Entity
-@Table(name = "users")
+import org.springframework.data.annotation.Id;
 
+
+@Document(collection = "users")
 public class User {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
-    @Column(unique = true, nullable = false)
+    private String id;
     private String username;
-
-    @Column(nullable = false)
     private String password;
 
     //store role like "USER" or "ADMIN"
-    @Column(nullable = false)
+    
     private String role ="USER";
 
     public User() {
@@ -34,10 +25,10 @@ public class User {
     }
 
     // Getters and Setters
-    public Long getId() {
+    public String getId() {
         return id;
     }
-    public void setId(Long id) {
+    public void setId(String id){
         this.id = id;
     }
 
